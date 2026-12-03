@@ -1,4 +1,4 @@
-# Currency-Classifier
+# Indian Currency Classifier
 
 A deep learning model that classifies Indian currency denominations (₹10, ₹20, ₹50, ₹100, ₹200, ₹500) using MobileNetV2 transfer learning with TensorFlow/Keras.
 
@@ -13,12 +13,13 @@ A deep learning model that classifies Indian currency denominations (₹10, ₹2
 ## Project Structure
 
 ```
-├── currency_classifier_gui.py     
-├── streamlit_app.py               
-├── best_currency_classifier.h5    
-├── best_currency_classifier.tflite
-├── requirements.txt               
-├── .streamlit/                      
+
+├── currency_classifier_gui.py      # Desktop GUI application (Tkinter)
+├── streamlit_app.py                # Web interface (Streamlit)
+├── best_currency_classifier.h5     # Trained model (Keras format)
+├── best_currency_classifier.tflite # Optimized model (TensorFlow Lite)
+├── requirements.txt                # Python dependencies
+├── .streamlit/                      # Streamlit configuration
 └── .gitignore
 ```
 
